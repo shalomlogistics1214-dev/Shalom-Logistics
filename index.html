@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shalom Logistics | Freight Forwarding & Customs Clearance</title>
+<meta name="description" content="Shalom Logistics provides LCL and FCL freight forwarding, customs clearance, permits, trucking, door delivery and Singapore import handling for Malaysia importers.">
+<style>
+:root{--navy:#071426;--blue:#0b66d4;--light:#f4f7fb;--text:#182536;--muted:#64748b;--white:#fff;--line:#dbe4ef}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;color:var(--text);line-height:1.6;background:#fff}
+a{text-decoration:none;color:inherit}
+.container{width:min(1120px,92%);margin:auto}
+header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:20;box-shadow:0 2px 14px #0002}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:22px;font-weight:800;letter-spacing:.4px}.logo span{color:#58a6ff}
+nav{display:flex;gap:24px;font-size:14px}
+nav a{opacity:.9}nav a:hover{color:#58a6ff}
+.hero{background:linear-gradient(135deg,#071426 0%,#0b2748 60%,#0b66d4 100%);color:#fff;padding:92px 0 84px}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:55px;align-items:center}
+.badge{display:inline-block;background:#ffffff16;border:1px solid #ffffff2b;border-radius:30px;padding:7px 13px;font-size:13px;margin-bottom:18px}
+h1{font-size:clamp(38px,5vw,64px);line-height:1.08;margin-bottom:20px}
+.hero p{font-size:19px;color:#dce9f8;max-width:680px}
+.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-block;padding:14px 22px;border-radius:9px;font-weight:700;font-size:15px}
+.btn-primary{background:#fff;color:var(--navy)}.btn-secondary{border:1px solid #ffffff55;color:#fff}
+.quote-card{background:#fff;color:var(--text);padding:28px;border-radius:18px;box-shadow:0 18px 50px #0004}
+.quote-card h3{font-size:23px;margin-bottom:7px}.quote-card p{color:var(--muted);font-size:14px}
+.quick{margin-top:18px;display:grid;gap:10px}.quick div{background:var(--light);padding:11px 13px;border-radius:8px;font-size:14px}
+section{padding:78px 0}.light{background:var(--light)}
+.section-title{text-align:center;max-width:760px;margin:0 auto 42px}.section-title h2{font-size:36px;line-height:1.2;margin-bottom:10px}.section-title p{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{border:1px solid var(--line);border-radius:14px;padding:25px;background:#fff}.icon{font-size:30px;margin-bottom:14px}.card h3{font-size:19px;margin-bottom:8px}.card p{color:var(--muted);font-size:14px}
+.why{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.why h2{font-size:38px;line-height:1.2;margin-bottom:16px}.why p{color:var(--muted)}
+.points{display:grid;gap:16px;margin-top:24px}.point{display:flex;gap:13px}.check{width:28px;height:28px;border-radius:50%;background:#e7f1ff;color:var(--blue);display:grid;place-items:center;font-weight:800;flex:none}
+.process{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.step{background:#fff;border:1px solid var(--line);padding:22px;border-radius:13px}.step b{display:block;color:var(--blue);font-size:13px;margin-bottom:8px}
+.form-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px}.form-info h2{font-size:38px;line-height:1.2;margin-bottom:14px}.form-info p{color:var(--muted)}form{background:#fff;padding:28px;border:1px solid var(--line);border-radius:16px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{margin-bottom:14px}.field label{display:block;font-weight:700;font-size:13px;margin-bottom:6px}.field input,.field select,.field textarea{width:100%;padding:12px;border:1px solid #ccd7e5;border-radius:8px;font:inherit}.field textarea{min-height:100px;resize:vertical}
+.full{grid-column:1/-1}.submit{width:100%;border:0;cursor:pointer;background:var(--blue);color:#fff;padding:14px;border-radius:9px;font-size:16px;font-weight:800}
+.contact{background:var(--navy);color:#fff}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}.contact h2{font-size:38px;line-height:1.2;margin-bottom:13px}.contact p{color:#c9d6e5}.contact-box{display:grid;gap:12px}.contact-item{padding:16px 18px;border:1px solid #ffffff22;border-radius:10px;background:#ffffff08}
+footer{background:#04101e;color:#9fb0c4;padding:22px 0;font-size:13px}.footer-flex{display:flex;justify-content:space-between;gap:15px}
+@media(max-width:850px){nav{display:none}.hero-grid,.why,.form-wrap,.contact-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.process{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.hero{padding:65px 0}.cards,.grid2,.process{grid-template-columns:1fr}section{padding:58px 0}.section-title h2,.why h2,.form-info h2,.contact h2{font-size:30px}.footer-flex{display:block}.footer-flex div+div{margin-top:8px}}
+</style>
+</head>
+<body>
+<header>
+<div class="container nav">
+<a class="logo" href="#">SHALOM <span>LOGISTICS</span></a>
+<nav><a href="#services">Services</a><a href="#why">Why Us</a><a href="#quote">Get a Quote</a><a href="#contact">Contact</a></nav>
+</div>
+</header>
+
+<section class="hero">
+<div class="container hero-grid">
+<div>
+<div class="badge">Malaysia Import & Logistics Services</div>
+<h1>Freight Forwarding & Customs Clearance in Malaysia</h1>
+<p><strong>Fast Quotes. Reliable Handling. Smooth Delivery.</strong><br><br>
+Shalom Logistics helps importers manage LCL & FCL freight forwarding, customs clearance, permits, trucking and door delivery — with a focus on fast quotation response.</p>
+<div class="buttons">
+<a class="btn btn-primary" href="#quote">GET A FAST QUOTE</a>
+<a class="btn btn-secondary" href="https://wa.me/60199201214?text=Hi%20Shalom%20Logistics%2C%20I%20would%20like%20a%20freight%20quotation." target="_blank">WHATSAPP US</a>
+</div>
+</div>
+<div class="quote-card">
+<h3>Need a Freight Quote?</h3>
+<p>Send us your cargo details. The more information you provide, the faster we can prepare your quotation.</p>
+<div class="quick">
+<div>📦 Commodity / Product</div>
+<div>⚖️ Weight & Quantity</div>
+<div>📐 Dimensions / CBM</div>
+<div>📍 Origin & Destination</div>
+<div>🚢 LCL / FCL / Other</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="services">
+<div class="container">
+<div class="section-title"><h2>Our Logistics Services</h2><p>Practical logistics support for importers in Malaysia, from shipment coordination through delivery.</p></div>
+<div class="cards">
+<div class="card"><div class="icon">🚢</div><h3>LCL & FCL Freight Forwarding</h3><p>Handling for Less than Container Load and Full Container Load shipments, including shipment coordination and port handling.</p></div>
+<div class="card"><div class="icon">🛃</div><h3>Customs Clearance & Permits</h3><p>Assistance with Malaysia customs clearance, documentation and permit arrangements for import shipments.</p></div>
+<div class="card"><div class="icon">🚚</div><h3>Trucking & Door Delivery</h3><p>Arrange port pickup, trucking and delivery to your consignee based on your cargo requirements.</p></div>
+<div class="card"><div class="icon">🇸🇬</div><h3>Singapore Import Handling</h3><p>Support for Singapore import shipments, customs coordination and delivery to consignee.</p></div>
+</div>
+</div>
+</section>
+
+<section id="why" class="light">
+<div class="container why">
+<div>
+<h2>Your Logistics, Handled.</h2>
+<p>Importing cargo doesn't have to be complicated. We help coordinate the logistics requirements around your shipment so you can focus on your business.</p>
+<div class="points">
+<div class="point"><div class="check">✓</div><div><b>Fast quotation response</b><br><span>Send your shipment details and get a quick response from our team.</span></div></div>
+<div class="point"><div class="check">✓</div><div><b>Complete shipment coordination</b><br><span>Freight, customs, trucking and delivery support under one logistics partner.</span></div></div>
+<div class="point"><div class="check">✓</div><div><b>Direct communication</b><br><span>Clear communication about your cargo requirements and quotation.</span></div></div>
+<div class="point"><div class="check">✓</div><div><b>Malaysia-focused service</b><br><span>Support for importers handling cargo through Malaysia.</span></div></div>
+</div>
+</div>
+<div>
+<div class="quote-card"><h3>Get a Fast Freight Quote</h3><p>WhatsApp your cargo details to start.</p><div class="buttons"><a class="btn" style="background:#0b66d4;color:#fff" href="https://wa.me/60199201214?text=Hi%20Shalom%20Logistics%2C%20please%20quote%20my%20shipment." target="_blank">WHATSAPP FOR QUOTE</a></div></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="section-title"><h2>From Port to Consignee</h2><p>We can coordinate the key logistics steps around your shipment.</p></div>
+<div class="process">
+<div class="step"><b>01</b>Freight Forwarding</div>
+<div class="step"><b>02</b>Customs Clearance</div>
+<div class="step"><b>03</b>Cargo Release</div>
+<div class="step"><b>04</b>Trucking</div>
+<div class="step"><b>05</b>Delivery to Consignee</div>
+</div>
+</div>
+</section>
+
+<section id="quote" class="light">
+<div class="container form-wrap">
+<div class="form-info">
+<h2>Request a Fast Freight Quote</h2>
+<p>Tell us about your shipment. This form opens WhatsApp with your details so you can send the request directly to Shalom Logistics.</p>
+<br><p><b>Tip:</b> If available, send your commercial invoice, packing list, cargo photos or dimensions together with your request.</p>
+</div>
+<form id="quoteForm">
+<div class="grid2">
+<div class="field"><label>Name *</label><input id="name" required></div>
+<div class="field"><label>Company</label><input id="company"></div>
+<div class="field"><label>WhatsApp Number *</label><input id="phone" required></div>
+<div class="field"><label>Email</label><input id="email" type="email"></div>
+<div class="field"><label>Origin *</label><input id="origin" placeholder="City / Port / Country" required></div>
+<div class="field"><label>Destination *</label><input id="destination" placeholder="City / Port / Country" required></div>
+<div class="field"><label>Commodity *</label><input id="commodity" required></div>
+<div class="field"><label>Shipment Type</label><select id="shipment"><option>LCL</option><option>FCL</option><option>Other</option></select></div>
+<div class="field"><label>Quantity</label><input id="quantity" placeholder="Cartons / pallets / pieces"></div>
+<div class="field"><label>Total Weight</label><input id="weight" placeholder="KG"></div>
+<div class="field"><label>Dimensions / CBM</label><input id="cbm" placeholder="e.g. 2.5 CBM"></div>
+<div class="field"><label>Service Required</label><select id="service"><option>Freight Forwarding</option><option>Customs Clearance</option><option>Permit Arrangement</option><option>Trucking / Door Delivery</option><option>Singapore Import Handling</option><option>Multiple Services</option></select></div>
+<div class="field full"><label>Additional Information</label><textarea id="notes" placeholder="Delivery address, cargo details, special requirements, etc."></textarea></div>
+</div>
+<button class="submit" type="submit">SEND QUOTE REQUEST ON WHATSAPP</button>
+</form>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<div class="container contact-grid">
+<div><h2>Ready to Move Your Cargo?</h2><p>Send your shipment details and let Shalom Logistics help coordinate the logistics.</p><div class="buttons"><a class="btn btn-primary" href="https://wa.me/60199201214?text=Hi%20Shalom%20Logistics%2C%20I%20need%20a%20freight%20quote." target="_blank">WHATSAPP SHALOM LOGISTICS</a></div></div>
+<div class="contact-box">
+<div class="contact-item"><b>WhatsApp</b><br>+6019-920 1214</div>
+<div class="contact-item"><b>Location</b><br>Malaysia</div>
+<div class="contact-item"><b>Email</b><br>Replace with your business email</div>
+</div>
+</div>
+</section>
+
+<footer><div class="container footer-flex"><div>© 2026 Shalom Logistics. All Rights Reserved.</div><div>Freight Forwarding • Customs Clearance • Trucking • Delivery</div></div></footer>
+
+<script>
+document.getElementById('quoteForm').addEventListener('submit',function(e){
+e.preventDefault();
+const v=id=>document.getElementById(id).value.trim();
+const msg=`Hi Shalom Logistics, I would like a freight quotation.
+
+Name: ${v('name')}
+Company: ${v('company')}
+WhatsApp: ${v('phone')}
+Email: ${v('email')}
+
+Origin: ${v('origin')}
+Destination: ${v('destination')}
+Commodity: ${v('commodity')}
+Shipment Type: ${v('shipment')}
+Quantity: ${v('quantity')}
+Weight: ${v('weight')}
+Dimensions / CBM: ${v('cbm')}
+Service Required: ${v('service')}
+
+Additional Information:
+${v('notes')}`;
+window.open('https://wa.me/60199201214?text='+encodeURIComponent(msg),'_blank');
+});
+</script>
+</body>
+</html>
